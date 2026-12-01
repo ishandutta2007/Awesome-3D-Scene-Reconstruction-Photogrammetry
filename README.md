@@ -32,6 +32,8 @@
 - [🎯 Quick Selection Guide](#quick-selection-guide)
 - [🤝 Contributing](#contributing)
 - [📜 License](#license)
+- [⭐ Star History](#star-history)
+- [💖 Support](#support)
 
 ---
 
@@ -156,3 +158,21 @@ Contributions are welcome! 🎉 To suggest a new open-source 3D reconstruction t
 ## 📜 License
 
 This curated list is licensed under the [MIT License](LICENSE). ⚖️
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list of 3D scene reconstruction and photogrammetry tools! 🙏 If you found this repository helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📣 **Share** it with your 3D vision, robotics, and photogrammetry community
+
+☕ Want to support ongoing curation and open-source maintenance?
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee%20%2F%20Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
+
+👉 [Sponsor on GitHub / Buy Me a Coffee](https://github.com/sponsors/ishandutta2007) 💖
