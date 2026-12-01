@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome 3D Scene Reconstruction & Photogrammetry Banner" width="100%" />
+</p>
+
 # Awesome 3D Scene Reconstruction & Photogrammetry [![Awesome](https://awesome.re)](https://awesome.re)
 
 **Curated directory of open-source 3D scene reconstruction software, photogrammetry pipelines, Structure-from-Motion (SfM), Multi-View Stereo (MVS), 3D Gaussian Splatting (3DGS), Neural Radiance Fields (NeRF), Visual SLAM, drone mapping, and commercial 3D scanning platforms.**
