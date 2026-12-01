@@ -160,6 +160,10 @@ A curated list of the best open-source 3D scene reconstruction software, Structu
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
+
+The global photogrammetry and 3D reconstruction software market is estimated at **$1.6B–$2.0B+ in 2025–2026** (growing at ~12%–16% CAGR), driven by drone mapping, digital twins, AEC, and generative AI 3D capture. The sector is **moderately fragmented** rather than winner-take-all: while enterprise heavyweights (such as Epic Games' RealityCapture, Pix4D, Agisoft, and Trimble) anchor surveying and VFX workflows, specialized mobile/AI startups (Luma AI, Polycam) and strong open-source pipelines continue to capture distinct verticals.
+
 | Platform | Description | Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
 | [RealityCapture (Capturing Reality / Epic Games)](https://capturingreality.com) | High-speed commercial photogrammetry software capable of combining laser scans and photos into ultra-dense 3D meshes. | **$1,250/user/year** standalone seat (or **$1,850/user/year** Unreal Subscription bundle) for entities with ≥$1M annual gross revenue. | **Free forever** with full feature access and no project/export caps for individuals, students, educators, and businesses generating **<$1M USD gross annual revenue**. | **~$22.5B valuation** (2024 Disney round; ~$10B–$15.7B secondary) / **~$5.7B annual revenue** (parent Epic Games, 2024) |
