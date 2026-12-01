@@ -2,34 +2,32 @@
   <img src="assets/banner.svg" alt="Awesome 3D Scene Reconstruction & Photogrammetry Banner" width="100%" />
 </p>
 
-# Awesome 3D Scene Reconstruction & Photogrammetry [![Awesome](https://awesome.re)](https://awesome.re)
+# 🌐 Awesome 3D Scene Reconstruction & Photogrammetry [![Awesome](https://awesome.re)](https://awesome.re)
 
-**Curated directory of open-source 3D scene reconstruction software, photogrammetry pipelines, Structure-from-Motion (SfM), Multi-View Stereo (MVS), 3D Gaussian Splatting (3DGS), Neural Radiance Fields (NeRF), Visual SLAM, drone mapping, and commercial 3D scanning platforms.**
+**Curated directory of open-source 3D scene reconstruction software, photogrammetry pipelines, Structure-from-Motion (SfM), Multi-View Stereo (MVS), 3D Gaussian Splatting (3DGS), Neural Radiance Fields (NeRF), Visual SLAM, drone mapping, and commercial 3D scanning platforms.** ✨
 
-> Looking for the best open-source photogrammetry software, COLMAP alternatives, 3D Gaussian Splatting frameworks, or LiDAR/RGB-D SLAM libraries? Star this repository to bookmark the most popular, actively maintained tools ranked by GitHub stars and commercial market scale.
+> 💡 Looking for the best open-source photogrammetry software, COLMAP alternatives, 3D Gaussian Splatting frameworks, or LiDAR/RGB-D SLAM libraries? ⭐ Star this repository to bookmark the most popular, actively maintained tools ranked by GitHub stars and commercial market scale.
 
-## Contents
+## 📚 Contents
 
-- [Open-Source Software](#open-source-software)
-  - [Full Photogrammetry Pipelines & GUI Suites](#full-photogrammetry-pipelines--gui-suites)
-  - [Structure-from-Motion (SfM) & Multi-View Stereo (MVS)](#structure-from-motion-sfm--multi-view-stereo-mvs)
-  - [3D Gaussian Splatting & Neural Radiance Fields (NeRF)](#3d-gaussian-splatting--neural-radiance-fields-nerf)
-  - [Aerial Drone Mapping & GIS Photogrammetry](#aerial-drone-mapping--gis-photogrammetry)
-  - [SLAM, RGB-D & Real-Time 3D Scanning](#slam-rgb-d--real-time-3d-scanning)
-  - [Mesh Processing & Point Cloud Utilities](#mesh-processing--point-cloud-utilities)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [Quick Selection Guide](#quick-selection-guide)
-- [Contributing](#contributing)
-- [License](#license)
+- [🧩 Open-Source Software](#open-source-software)
+  - [🏗️ Full Photogrammetry Pipelines & GUI Suites](#full-photogrammetry-pipelines--gui-suites)
+  - [📷 Structure-from-Motion (SfM) & Multi-View Stereo (MVS)](#structure-from-motion-sfm--multi-view-stereo-mvs)
+  - [✨ 3D Gaussian Splatting & Neural Radiance Fields (NeRF)](#3d-gaussian-splatting--neural-radiance-fields-nerf)
+  - [🛸 Aerial Drone Mapping & GIS Photogrammetry](#aerial-drone-mapping--gis-photogrammetry)
+  - [🤖 SLAM, RGB-D & Real-Time 3D Scanning](#slam-rgb-d--real-time-3d-scanning)
+  - [🛠️ Mesh Processing & Point Cloud Utilities](#mesh-processing--point-cloud-utilities)
+- [☁️ SaaS / Hosted Platforms](#saas--hosted-platforms)
+  - [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [🎯 Quick Selection Guide](#quick-selection-guide)
+- [🤝 Contributing](#contributing)
+- [📜 License](#license)
 
 ---
 
+## 🧩 Open-Source Software
 
-
-## Open-Source Software
-
-### Full Photogrammetry Pipelines & GUI Suites
+### 🏗️ Full Photogrammetry Pipelines & GUI Suites
 
 * [COLMAP](https://github.com/colmap/colmap) [![GitHub stars](https://img.shields.io/github/stars/colmap/colmap?style=social&color=white)](https://github.com/colmap/colmap/stargazers) - General-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline with both graphical and command-line interfaces. ([Website](https://colmap.github.io/))
 * [Meshroom](https://github.com/alicevision/Meshroom) [![GitHub stars](https://img.shields.io/github/stars/alicevision/Meshroom?style=social&color=white)](https://github.com/alicevision/Meshroom/stargazers) - Node-based open-source 3D reconstruction software built on the AliceVision photogrammetric computer vision framework. ([Website](https://alicevision.org/))
@@ -40,7 +38,7 @@
 * [MicMac](https://github.com/micmacIGN/micmac) [![GitHub stars](https://img.shields.io/github/stars/micmacIGN/micmac?style=social&color=white)](https://github.com/micmacIGN/micmac/stargazers) - Free, open-source photogrammetric suite developed by IGN France for 3D reconstruction across terrestrial, aerial, and satellite domains. ([Website](https://micmac.ensg.eu/))
 * [Regard3D](https://github.com/rhiestan/Regard3D) [![GitHub stars](https://img.shields.io/github/stars/rhiestan/Regard3D?style=social&color=white)](https://github.com/rhiestan/Regard3D/stargazers) - Free, multi-platform, open-source Structure-from-Motion GUI application that converts photos of an object into a 3D model. ([Website](https://www.regard3d.org/))
 
-### Structure-from-Motion (SfM) & Multi-View Stereo (MVS)
+### 📷 Structure-from-Motion (SfM) & Multi-View Stereo (MVS)
 
 * [VGGT](https://github.com/facebookresearch/vggt) [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/vggt?style=social&color=white)](https://github.com/facebookresearch/vggt/stargazers) - Visual Geometry Grounded Transformer for feed-forward 3D reconstruction of cameras, point maps, depth maps, and 3D point tracks from one or more views.
 * [Ceres Solver](https://github.com/ceres-solver/ceres-solver) [![GitHub stars](https://img.shields.io/github/stars/ceres-solver/ceres-solver?style=social&color=white)](https://github.com/ceres-solver/ceres-solver/stargazers) - Open-source C++ library for modeling and solving large, complicated nonlinear least squares and bundle adjustment problems. ([Website](https://ceres-solver.github.io/ceres-solver/))
@@ -52,7 +50,7 @@
 * [CMVS / PMVS2](https://github.com/pmoulon/CMVS-PMVS) [![GitHub stars](https://img.shields.io/github/stars/pmoulon/CMVS-PMVS?style=social&color=white)](https://github.com/pmoulon/CMVS-PMVS/stargazers) - Patch-based Multi-View Stereo and Clustering Views for Multi-View Stereo software for dense 3D reconstruction.
 * [TheiaSfM](https://github.com/sweeneychris/TheiaSfM) [![GitHub stars](https://img.shields.io/github/stars/sweeneychris/TheiaSfM?style=social&color=white)](https://github.com/sweeneychris/TheiaSfM/stargazers) - Computer vision library aimed at providing efficient and reliable algorithms for global and incremental Structure-from-Motion.
 
-### 3D Gaussian Splatting & Neural Radiance Fields (NeRF)
+### ✨ 3D Gaussian Splatting & Neural Radiance Fields (NeRF)
 
 * [3D Gaussian Splatting (Inria)](https://github.com/graphdeco-inria/gaussian-splatting) [![GitHub stars](https://img.shields.io/github/stars/graphdeco-inria/gaussian-splatting?style=social&color=white)](https://github.com/graphdeco-inria/gaussian-splatting/stargazers) - Official reference implementation for real-time radiance field rendering via 3D Gaussian Splatting. ([Project Page](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/))
 * [Instant-NGP](https://github.com/NVlabs/instant-ngp) [![GitHub stars](https://img.shields.io/github/stars/NVlabs/instant-ngp?style=social&color=white)](https://github.com/NVlabs/instant-ngp/stargazers) - Fast neural graphics primitives enabling near-instant training of NeRFs, SDFs, and neural images on NVIDIA GPUs. ([Project Page](https://nvlabs.github.io/instant-ngp/))
@@ -68,7 +66,7 @@
 * [NerfAcc](https://github.com/nerfstudio-project/nerfacc) [![GitHub stars](https://img.shields.io/github/stars/nerfstudio-project/nerfacc?style=social&color=white)](https://github.com/nerfstudio-project/nerfacc/stargazers) - General PyTorch toolbox for accelerating Neural Radiance Fields via efficient volumetric ray sampling. ([Website](https://www.nerfacc.com/))
 * [NeuS2](https://github.com/19reborn/NeuS2) [![GitHub stars](https://img.shields.io/github/stars/19reborn/NeuS2?style=social&color=white)](https://github.com/19reborn/NeuS2/stargazers) - Fast neural surface reconstruction using multi-resolution hash encodings to extract high-fidelity 3D meshes from multi-view images.
 
-### Aerial Drone Mapping & GIS Photogrammetry
+### 🛸 Aerial Drone Mapping & GIS Photogrammetry
 
 * [OpenDroneMap (ODM)](https://github.com/OpenDroneMap/ODM) [![GitHub stars](https://img.shields.io/github/stars/OpenDroneMap/ODM?style=social&color=white)](https://github.com/OpenDroneMap/ODM/stargazers) - Command-line toolkit for processing aerial drone imagery into orthophotos, digital elevation models (DEMs), and 3D textured models. ([Website](https://opendronemap.org/))
 * [Potree](https://github.com/potree/potree) [![GitHub stars](https://img.shields.io/github/stars/potree/potree?style=social&color=white)](https://github.com/potree/potree/stargazers) - WebGL-based point cloud renderer capable of streaming and visualizing billions of photogrammetry and LiDAR points in the browser. ([Website](http://potree.org/))
@@ -79,7 +77,7 @@
 * [NodeODM](https://github.com/OpenDroneMap/NodeODM) [![GitHub stars](https://img.shields.io/github/stars/OpenDroneMap/NodeODM?style=social&color=white)](https://github.com/OpenDroneMap/NodeODM/stargazers) - Lightweight REST API server wrapping OpenDroneMap for distributed cloud or local photogrammetry processing.
 * [ClusterODM](https://github.com/OpenDroneMap/ClusterODM) [![GitHub stars](https://img.shields.io/github/stars/OpenDroneMap/ClusterODM?style=social&color=white)](https://github.com/OpenDroneMap/ClusterODM/stargazers) - NodeODM-compatible autoscalable load balancer and task tracker for horizontally scaling aerial photogrammetry pipelines.
 
-### SLAM, RGB-D & Real-Time 3D Scanning
+### 🤖 SLAM, RGB-D & Real-Time 3D Scanning
 
 * [Open3D](https://github.com/isl-org/Open3D) [![GitHub stars](https://img.shields.io/github/stars/isl-org/Open3D?style=social&color=white)](https://github.com/isl-org/Open3D/stargazers) - Modern open-source library supporting rapid 3D data processing, RGB-D odometry, TSDF volume integration, and surface reconstruction. ([Website](http://www.open3d.org/))
 * [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) [![GitHub stars](https://img.shields.io/github/stars/UZ-SLAMLab/ORB_SLAM3?style=social&color=white)](https://github.com/UZ-SLAMLab/ORB_SLAM3/stargazers) - Accurate open-source library for visual, visual-inertial, and multi-map SLAM supporting monocular, stereo, and RGB-D cameras.
@@ -94,7 +92,7 @@
 * [nvblox](https://github.com/nvidia-isaac/nvblox) [![GitHub stars](https://img.shields.io/github/stars/nvidia-isaac/nvblox?style=social&color=white)](https://github.com/nvidia-isaac/nvblox/stargazers) - GPU-accelerated signed distance field (TSDF/ESDF) 3D reconstruction library for robotics and real-time depth mapping.
 * [Kintinuous](https://github.com/mp3guy/Kintinuous) [![GitHub stars](https://img.shields.io/github/stars/mp3guy/Kintinuous?style=social&color=white)](https://github.com/mp3guy/Kintinuous/stargazers) - Spatially extended KinectFusion-based dense RGB-D SLAM system with loop closure for large-scale 3D scanning.
 
-### Mesh Processing & Point Cloud Utilities
+### 🛠️ Mesh Processing & Point Cloud Utilities
 
 * [Blender](https://github.com/blender/blender) [![GitHub stars](https://img.shields.io/github/stars/blender/blender?style=social&color=white)](https://github.com/blender/blender/stargazers) - Free and open-source 3D creation suite widely used for cleaning, retopologizing, baking textures, and rendering photogrammetry scans. ([Website](https://www.blender.org/))
 * [PCL (Point Cloud Library)](https://github.com/PointCloudLibrary/pcl) [![GitHub stars](https://img.shields.io/github/stars/PointCloudLibrary/pcl?style=social&color=white)](https://github.com/PointCloudLibrary/pcl/stargazers) - Standalone, large-scale, open C++ project for 2D/3D image and point cloud processing. ([Website](https://pointclouds.org/))
@@ -113,9 +111,9 @@
 
 
 
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
-### Sector Overview & Market Dynamics
+### 📊 Sector Overview & Market Dynamics
 
 The global photogrammetry and 3D reconstruction software market is estimated at **$1.6B–$2.0B+ in 2025–2026** (growing at ~12%–16% CAGR), driven by drone mapping, digital twins, AEC, and generative AI 3D capture. The sector is **moderately fragmented** rather than winner-take-all: while enterprise heavyweights (such as Epic Games' RealityCapture, Pix4D, Agisoft, and Trimble) anchor surveying and VFX workflows, specialized mobile/AI startups (Luma AI, Polycam) and strong open-source pipelines continue to capture distinct verticals.
 
@@ -128,23 +126,23 @@ The global photogrammetry and 3D reconstruction software market is estimated at 
 
 ---
 
-## Quick Selection Guide
+## 🎯 Quick Selection Guide
 
-- **Desktop Photogrammetry & Textured Meshes:** Start with **COLMAP + OpenMVS**, **Meshroom**, or **RealityCapture** (free under $1M revenue).
-- **Real-Time Photorealistic Novel View Synthesis (3DGS / NeRF):** Use **Nerfstudio**, **gsplat**, **Brush** (cross-platform WebGPU), or **LichtFeld Studio**.
-- **Drone Mapping, Orthophotos & GIS:** Choose **OpenDroneMap (ODM) / WebODM** paired with **PDAL**, **Potree**, and **CloudCompare**.
-- **Robotics, Real-Time RGB-D & Visual-Inertial SLAM:** Pick **ORB-SLAM3**, **RTAB-Map**, **FAST-LIO**, or **DUSt3R / VGGT** for uncalibrated multi-view geometry.
-- **Mesh Cleanup, Retopology & Point Cloud Automation:** Combine **Blender**, **MeshLab / PyMeshLab**, **Open3D**, and **Instant Meshes**.
+- 🏗️ **Desktop Photogrammetry & Textured Meshes:** Start with **COLMAP + OpenMVS**, **Meshroom**, or **RealityCapture** (free under $1M revenue).
+- ✨ **Real-Time Photorealistic Novel View Synthesis (3DGS / NeRF):** Use **Nerfstudio**, **gsplat**, **Brush** (cross-platform WebGPU), or **LichtFeld Studio**.
+- 🛸 **Drone Mapping, Orthophotos & GIS:** Choose **OpenDroneMap (ODM) / WebODM** paired with **PDAL**, **Potree**, and **CloudCompare**.
+- 🤖 **Robotics, Real-Time RGB-D & Visual-Inertial SLAM:** Pick **ORB-SLAM3**, **RTAB-Map**, **FAST-LIO**, or **DUSt3R / VGGT** for uncalibrated multi-view geometry.
+- 🛠️ **Mesh Cleanup, Retopology & Point Cloud Automation:** Combine **Blender**, **MeshLab / PyMeshLab**, **Open3D**, and **Instant Meshes**.
 
-## Contributing
+## 🤝 Contributing
 
-Contributions are welcome! To suggest a new open-source 3D reconstruction tool, photogrammetry library, or SaaS platform:
+Contributions are welcome! 🎉 To suggest a new open-source 3D reconstruction tool, photogrammetry library, or SaaS platform:
 
-1. Fork the repository and create a feature branch.
-2. Add the project under the appropriate category in `README.md`, keeping open-source entries sorted descending by GitHub stars and SaaS entries sorted descending by company size.
-3. Include a concise, factual description, working links, and up-to-date star badge or pricing details.
-4. Open a Pull Request describing your additions.
+1. 🍴 Fork the repository and create a feature branch.
+2. 📝 Add the project under the appropriate category in `README.md`, keeping open-source entries sorted descending by GitHub stars and SaaS entries sorted descending by company size.
+3. 🔗 Include a concise, factual description, working links, and up-to-date star badge or pricing details.
+4. 🚀 Open a Pull Request describing your additions.
 
-## License
+## 📜 License
 
-This curated list is licensed under the [MIT License](LICENSE).
+This curated list is licensed under the [MIT License](LICENSE). ⚖️
