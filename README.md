@@ -2,7 +2,17 @@
   <img src="assets/banner.svg" alt="Awesome 3D Scene Reconstruction & Photogrammetry Banner" width="100%" />
 </p>
 
-# 🌐 Awesome 3D Scene Reconstruction & Photogrammetry [![Awesome](https://awesome.re)](https://awesome.re)
+# 🌐 Awesome 3D Scene Reconstruction & Photogrammetry
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry?style=flat-square&logo=github&color=gold" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry?style=flat-square&logo=github&color=blue" alt="GitHub forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry?style=flat-square&color=green" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-3D-Scene-Reconstruction-Photogrammetry/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
 **Curated directory of open-source 3D scene reconstruction software, photogrammetry pipelines, Structure-from-Motion (SfM), Multi-View Stereo (MVS), 3D Gaussian Splatting (3DGS), Neural Radiance Fields (NeRF), Visual SLAM, drone mapping, and commercial 3D scanning platforms.** ✨
 
