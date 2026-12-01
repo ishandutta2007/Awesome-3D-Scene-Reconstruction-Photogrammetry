@@ -160,12 +160,9 @@ A curated list of the best open-source 3D scene reconstruction software, Structu
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Luma AI](https://lumalabs.ai) - Cloud-powered 3D capture app and web platform turning smartphone videos into photorealistic NeRFs, 3D Gaussian Splats, and game-ready meshes.
-
-* [Polycam](https://poly.cam) - Mobile and web 3D scanning platform supporting LiDAR capture, cloud photogrammetry, Gaussian Splatting, and floor plan generation.
-
-* [RealityCapture (Capturing Reality / Epic Games)](https://capturingreality.com) - High-speed commercial photogrammetry software capable of combining laser scans and photos into ultra-dense 3D meshes.
-
-* [Agisoft Metashape](https://agisoft.com) - Standalone commercial photogrammetry product performing photogrammetric processing of digital images and generating 3D spatial data.
+| Platform | Description | Pricing | Free Tier Limits |
+| :--- | :--- | :--- | :--- |
+| [Luma AI](https://lumalabs.ai) | Cloud-powered 3D capture app and web platform turning smartphone videos into photorealistic NeRFs, 3D Gaussian Splats, and game-ready meshes. | Starts at **$30/month** ($25/mo billed annually at $300/yr) for Plus (10,000 credits/mo); Pro $90/mo (40,000 credits/mo); Ultra $300/mo (150,000 credits/mo). | Free 3D Capture app supports free NeRF/Splat capture and web viewing (non-commercial); web workspace provides introductory trial credits (~30 watermarked draft-res generations/mo, non-commercial; no unlimited permanent free tier). |
+| [Polycam](https://poly.cam) | Mobile and web 3D scanning platform supporting LiDAR capture, cloud photogrammetry, Gaussian Splatting, and floor plan generation. | Starts at **$30/month** ($150/yr or $12.50/mo billed annually) for Basic; Business starts at **$400/year per user**; Enterprise starts at **$1,200/year per user** (3-seat min). | **Free forever** plan limited to **5 photogrammetry captures** (max **150 photos/capture**), **GLTF-only mesh exports**, and public link sharing (7-day free trial on annual Basic plan). |
+| [RealityCapture (Capturing Reality / Epic Games)](https://capturingreality.com) | High-speed commercial photogrammetry software capable of combining laser scans and photos into ultra-dense 3D meshes. | **$1,250/user/year** standalone seat (or **$1,850/user/year** Unreal Subscription bundle) for entities with ≥$1M annual gross revenue. | **Free forever** with full feature access and no project/export caps for individuals, students, educators, and businesses generating **<$1M USD gross annual revenue**. |
+| [Agisoft Metashape](https://agisoft.com) | Standalone commercial photogrammetry product performing photogrammetric processing of digital images and generating 3D spatial data. | One-time perpetual license: **$179 USD** (Standard Edition, node-locked) and **$3,499 USD** (Professional Edition); Educational licenses at $59 (Standard) / $549 (Pro). | **30-day free trial** with full Professional Edition access and no project size, export, or watermark restrictions (no permanent free tier after trial). |
