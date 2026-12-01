@@ -44,113 +44,83 @@ A curated list of the best open-source 3D scene reconstruction software, Structu
 
 ## Open-Source Software
 
-
-
 ### Full Photogrammetry Pipelines & GUI Suites
 
-
-
-* [Meshroom (AliceVision)](https://alicevision.org) - Node-based open-source 3D reconstruction software based on the AliceVision photogrammetric computer vision framework. ([Source Code](https://github.com))
-
-* [COLMAP](https://github.io) - General-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline with both graphical and command-line interfaces. ([Source Code](https://github.com))
-
-* [OpenMVS](https://github.com) - Open Multi-View Stereo reconstruction library aiming to fill the gap between sparse point clouds and textured 3D meshes.
-
-* [Regard3D](https://regard3d.org) - Free, multi-platform, open-source Structure-from-Motion program that converts photos of an object into a 3D model. ([Source Code](https://github.com))
-
-* [MicMac](https://ensg.eu) - Free, open-source photogrammetric suite developed by IGN France for 3D reconstruction in terrestrial, aerial, and satellite domains. ([Source Code](https://github.com))
-
-* [OpenMVG](https://github.com) - Open Multiple View Geometry library providing a complete Structure-from-Motion pipeline for computer vision scientists and developers.
-
-* [VisualSFM](http://ccwu.me) - GUI application for 3D reconstruction using Structure-from-Motion with multicore bundle adjustment and GPU acceleration.
-
-
+* [COLMAP](https://github.com/colmap/colmap) [![GitHub stars](https://img.shields.io/github/stars/colmap/colmap?style=social&color=white)](https://github.com/colmap/colmap/stargazers) - General-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline with both graphical and command-line interfaces. ([Website](https://colmap.github.io/))
+* [Meshroom](https://github.com/alicevision/Meshroom) [![GitHub stars](https://img.shields.io/github/stars/alicevision/Meshroom?style=social&color=white)](https://github.com/alicevision/Meshroom/stargazers) - Node-based open-source 3D reconstruction software built on the AliceVision photogrammetric computer vision framework. ([Website](https://alicevision.org/))
+* [OpenMVG](https://github.com/openMVG/openMVG) [![GitHub stars](https://img.shields.io/github/stars/openMVG/openMVG?style=social&color=white)](https://github.com/openMVG/openMVG/stargazers) - Open Multiple View Geometry library providing a complete Structure-from-Motion pipeline for computer vision scientists and developers.
+* [OpenMVS](https://github.com/cdcseacave/openMVS) [![GitHub stars](https://img.shields.io/github/stars/cdcseacave/openMVS?style=social&color=white)](https://github.com/cdcseacave/openMVS/stargazers) - Open Multi-View Stereo reconstruction library aiming to fill the gap between sparse point clouds and textured 3D meshes.
+* [OpenSfM](https://github.com/mapillary/OpenSfM) [![GitHub stars](https://img.shields.io/github/stars/mapillary/OpenSfM?style=social&color=white)](https://github.com/mapillary/OpenSfM/stargazers) - Scalable Structure-from-Motion library written in Python and C++ for reconstructing camera poses and 3D scenes from large image datasets. ([Website](https://www.opensfm.org/))
+* [AliceVision](https://github.com/alicevision/AliceVision) [![GitHub stars](https://img.shields.io/github/stars/alicevision/AliceVision?style=social&color=white)](https://github.com/alicevision/AliceVision/stargazers) - Core C++ photogrammetric computer vision framework powering Meshroom with feature extraction, SfM, depth estimation, and texturing. ([Website](https://alicevision.org/))
+* [MicMac](https://github.com/micmacIGN/micmac) [![GitHub stars](https://img.shields.io/github/stars/micmacIGN/micmac?style=social&color=white)](https://github.com/micmacIGN/micmac/stargazers) - Free, open-source photogrammetric suite developed by IGN France for 3D reconstruction across terrestrial, aerial, and satellite domains. ([Website](https://micmac.ensg.eu/))
+* [Regard3D](https://github.com/rhiestan/Regard3D) [![GitHub stars](https://img.shields.io/github/stars/rhiestan/Regard3D?style=social&color=white)](https://github.com/rhiestan/Regard3D/stargazers) - Free, multi-platform, open-source Structure-from-Motion GUI application that converts photos of an object into a 3D model. ([Website](https://www.regard3d.org/))
 
 ### Structure-from-Motion (SfM) & Multi-View Stereo (MVS)
 
-
-
-* [GLOMAP](https://github.com) - General-purpose global Structure-from-Motion system that is orders of magnitude faster than incremental SfM while matching COLMAP accuracy.
-
-* [TheiaSfM](http://theia-sfm.org) - Computer vision library aimed at providing efficient and reliable algorithms for global and incremental Structure-from-Motion. ([Source Code](https://github.com))
-
-* [MVE (Multi-View Environment)](https://tu-darmstadt.de) - End-to-end pipeline for image-based geometry reconstruction including SfM, MVS, and Floating Scale Surface Reconstruction. ([Source Code](https://github.com))
-
-* [PMVS2 / CMVS](https://ens.fr) - Patch-based Multi-View Stereo and Clustering Views for Multi-View Stereo software for dense 3D reconstruction. ([Source Code](https://github.com))
-
-* [GTSAM](https://gtsam.org) - C++ library implementing smoothing and mapping (SAM) in robotics and vision using factor graphs and Bayes networks. ([Source Code](https://github.com))
-
-* [Ceres Solver](http://ceres-solver.org) - Open-source C++ library for modeling and solving large, complicated nonlinear least squares and bundle adjustment problems. ([Source Code](https://github.com))
-
-
+* [VGGT](https://github.com/facebookresearch/vggt) [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/vggt?style=social&color=white)](https://github.com/facebookresearch/vggt/stargazers) - Visual Geometry Grounded Transformer for feed-forward 3D reconstruction of cameras, point maps, depth maps, and 3D point tracks from one or more views.
+* [Ceres Solver](https://github.com/ceres-solver/ceres-solver) [![GitHub stars](https://img.shields.io/github/stars/ceres-solver/ceres-solver?style=social&color=white)](https://github.com/ceres-solver/ceres-solver/stargazers) - Open-source C++ library for modeling and solving large, complicated nonlinear least squares and bundle adjustment problems. ([Website](https://ceres-solver.github.io/ceres-solver/))
+* [hloc (Hierarchical Localization)](https://github.com/cvg/Hierarchical-Localization) [![GitHub stars](https://img.shields.io/github/stars/cvg/Hierarchical-Localization?style=social&color=white)](https://github.com/cvg/Hierarchical-Localization/stargazers) - Modular toolbox for visual localization and Structure-from-Motion combining learned local features/matchers with COLMAP.
+* [GTSAM](https://github.com/borglab/gtsam) [![GitHub stars](https://img.shields.io/github/stars/borglab/gtsam?style=social&color=white)](https://github.com/borglab/gtsam/stargazers) - C++ library implementing smoothing and mapping (SAM) in robotics and vision using factor graphs and Bayes networks. ([Website](https://borglab.github.io/gtsam/))
+* [GLOMAP](https://github.com/colmap/glomap) [![GitHub stars](https://img.shields.io/github/stars/colmap/glomap?style=social&color=white)](https://github.com/colmap/glomap/stargazers) - General-purpose global Structure-from-Motion system that is orders of magnitude faster than incremental SfM while matching COLMAP accuracy.
+* [VGGSfM](https://github.com/facebookresearch/vggsfm) [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/vggsfm?style=social&color=white)](https://github.com/facebookresearch/vggsfm/stargazers) - End-to-end differentiable Visual Geometry Grounded Deep Structure-from-Motion pipeline from Meta AI.
+* [MVE (Multi-View Environment)](https://github.com/simonfuhrmann/mve) [![GitHub stars](https://img.shields.io/github/stars/simonfuhrmann/mve?style=social&color=white)](https://github.com/simonfuhrmann/mve/stargazers) - End-to-end pipeline for image-based geometry reconstruction including SfM, MVS, and Floating Scale Surface Reconstruction.
+* [CMVS / PMVS2](https://github.com/pmoulon/CMVS-PMVS) [![GitHub stars](https://img.shields.io/github/stars/pmoulon/CMVS-PMVS?style=social&color=white)](https://github.com/pmoulon/CMVS-PMVS/stargazers) - Patch-based Multi-View Stereo and Clustering Views for Multi-View Stereo software for dense 3D reconstruction.
+* [TheiaSfM](https://github.com/sweeneychris/TheiaSfM) [![GitHub stars](https://img.shields.io/github/stars/sweeneychris/TheiaSfM?style=social&color=white)](https://github.com/sweeneychris/TheiaSfM/stargazers) - Computer vision library aimed at providing efficient and reliable algorithms for global and incremental Structure-from-Motion.
 
 ### 3D Gaussian Splatting & Neural Radiance Fields (NeRF)
 
-
-
-* [Nerfstudio](https://nerf.studio) - Modular PyTorch framework simplifying end-to-end creation, training, and testing of NeRFs and 3D Gaussian Splats. ([Source Code](https://github.com))
-
-* [gsplat](https://gsplat.studio) - CUDA-accelerated differentiable rasterization library for 3D Gaussian Splatting with Python bindings. ([Source Code](https://github.com))
-
-* [3D Gaussian Splatting (Inria)](https://inria.fr) - Official reference implementation for real-time radiance field rendering via 3D Gaussian Splatting. ([Source Code](https://github.com))
-
-* [Instant-NGP](https://github.io) - Fast neural graphics primitives enabling near-instant training of NeRFs, SDFs, and neural images on NVIDIA GPUs. ([Source Code](https://github.com))
-
-* [Postshot / Brush](https://github.com) - Cross-platform 3D reconstruction engine built in Rust using WebGPU for fast 3D Gaussian Splatting without proprietary CUDA dependencies.
-
-* [LichtFeld Studio](https://github.com) - High-performance C++ and CUDA interactive 3D Gaussian Splatting training and visualization studio.
-
-* [SuperSplat](https://superspl.at) - Open-source browser-based editor for inspecting, cropping, optimizing, and publishing 3D Gaussian Splats. ([Source Code](https://github.com))
-
-* [NeuS2](https://github.com) - Fast neural surface reconstruction using multi-resolution hash encodings to extract high-fidelity 3D meshes from multi-view images.
-
-
+* [3D Gaussian Splatting (Inria)](https://github.com/graphdeco-inria/gaussian-splatting) [![GitHub stars](https://img.shields.io/github/stars/graphdeco-inria/gaussian-splatting?style=social&color=white)](https://github.com/graphdeco-inria/gaussian-splatting/stargazers) - Official reference implementation for real-time radiance field rendering via 3D Gaussian Splatting. ([Project Page](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/))
+* [Instant-NGP](https://github.com/NVlabs/instant-ngp) [![GitHub stars](https://img.shields.io/github/stars/NVlabs/instant-ngp?style=social&color=white)](https://github.com/NVlabs/instant-ngp/stargazers) - Fast neural graphics primitives enabling near-instant training of NeRFs, SDFs, and neural images on NVIDIA GPUs. ([Project Page](https://nvlabs.github.io/instant-ngp/))
+* [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio) [![GitHub stars](https://img.shields.io/github/stars/nerfstudio-project/nerfstudio?style=social&color=white)](https://github.com/nerfstudio-project/nerfstudio/stargazers) - Modular PyTorch framework simplifying end-to-end creation, training, and testing of NeRFs and 3D Gaussian Splats. ([Docs](https://docs.nerf.studio/))
+* [SuperSplat](https://github.com/playcanvas/supersplat) [![GitHub stars](https://img.shields.io/github/stars/playcanvas/supersplat?style=social&color=white)](https://github.com/playcanvas/supersplat/stargazers) - Open-source browser-based editor for inspecting, cropping, optimizing, and publishing 3D Gaussian Splats. ([Editor](https://superspl.at/editor))
+* [threestudio](https://github.com/threestudio-project/threestudio) [![GitHub stars](https://img.shields.io/github/stars/threestudio-project/threestudio?style=social&color=white)](https://github.com/threestudio-project/threestudio/stargazers) - Unified modular framework for 3D content creation and neural scene reconstruction from text, images, and multi-view supervision.
+* [gsplat](https://github.com/nerfstudio-project/gsplat) [![GitHub stars](https://img.shields.io/github/stars/nerfstudio-project/gsplat?style=social&color=white)](https://github.com/nerfstudio-project/gsplat/stargazers) - CUDA-accelerated differentiable rasterization library for 3D Gaussian Splatting with Python bindings. ([Docs](https://docs.gsplat.studio/))
+* [Brush](https://github.com/ArthurBrussee/brush) [![GitHub stars](https://img.shields.io/github/stars/ArthurBrussee/brush?style=social&color=white)](https://github.com/ArthurBrussee/brush/stargazers) - Cross-platform 3D reconstruction engine built in Rust using WebGPU for fast 3D Gaussian Splatting without proprietary CUDA dependencies.
+* [LichtFeld Studio](https://github.com/MrNeRF/LichtFeld-Studio) [![GitHub stars](https://img.shields.io/github/stars/MrNeRF/LichtFeld-Studio?style=social&color=white)](https://github.com/MrNeRF/LichtFeld-Studio/stargazers) - High-performance C++ and CUDA interactive 3D Gaussian Splatting training and visualization studio. ([Website](https://lichtfeld.io/))
+* [SuGaR](https://github.com/Anttwo/SuGaR) [![GitHub stars](https://img.shields.io/github/stars/Anttwo/SuGaR?style=social&color=white)](https://github.com/Anttwo/SuGaR/stargazers) - Surface-aligned Gaussian Splatting for efficient 3D mesh reconstruction and high-quality rendering from multi-view images. ([Project Page](https://anttwo.github.io/sugar/))
+* [2D Gaussian Splatting](https://github.com/hbb1/2d-gaussian-splatting) [![GitHub stars](https://img.shields.io/github/stars/hbb1/2d-gaussian-splatting?style=social&color=white)](https://github.com/hbb1/2d-gaussian-splatting/stargazers) - Geometrically accurate radiance fields using 2D oriented planar Gaussian disks for high-fidelity surface and mesh reconstruction. ([Project Page](https://surfsplatting.github.io/))
+* [Mip-Splatting](https://github.com/autonomousvision/mip-splatting) [![GitHub stars](https://img.shields.io/github/stars/autonomousvision/mip-splatting?style=social&color=white)](https://github.com/autonomousvision/mip-splatting/stargazers) - Alias-free 3D Gaussian Splatting introducing 3D smoothing and 2D Mip filters for multi-scale rendering quality. ([Project Page](https://niujinshuchong.github.io/mip-splatting/))
+* [NerfAcc](https://github.com/nerfstudio-project/nerfacc) [![GitHub stars](https://img.shields.io/github/stars/nerfstudio-project/nerfacc?style=social&color=white)](https://github.com/nerfstudio-project/nerfacc/stargazers) - General PyTorch toolbox for accelerating Neural Radiance Fields via efficient volumetric ray sampling. ([Website](https://www.nerfacc.com/))
+* [NeuS2](https://github.com/19reborn/NeuS2) [![GitHub stars](https://img.shields.io/github/stars/19reborn/NeuS2?style=social&color=white)](https://github.com/19reborn/NeuS2/stargazers) - Fast neural surface reconstruction using multi-resolution hash encodings to extract high-fidelity 3D meshes from multi-view images.
 
 ### Aerial Drone Mapping & GIS Photogrammetry
 
-
-
-* [OpenDroneMap (ODM)](https://opendronemap.org) - Command-line toolkit for processing aerial drone imagery into orthophotos, digital elevation models (DEMs), and 3D textured models. ([Source Code](https://github.com))
-
-* [WebODM](https://opendronemap.orgwebodm/) - User-friendly, extendable web interface and API for OpenDroneMap with map visualization and point cloud measurement tools. ([Source Code](https://github.com))
-
-* [NodeODM](https://github.com) - Lightweight REST API server wrapping OpenDroneMap for distributed cloud or local photogrammetry processing.
-
-* [PDAL (Point Data Abstraction Library)](https://pdal.io) - C++ library and CLI tools for translating and manipulating point cloud data across GIS and photogrammetry formats. ([Source Code](https://github.com))
-
-* [CloudCompare](https://danielgm.net) - 3D point cloud and triangular mesh processing software designed for comparing dense point clouds from photogrammetry and LiDAR. ([Source Code](https://github.com))
-
-
+* [OpenDroneMap (ODM)](https://github.com/OpenDroneMap/ODM) [![GitHub stars](https://img.shields.io/github/stars/OpenDroneMap/ODM?style=social&color=white)](https://github.com/OpenDroneMap/ODM/stargazers) - Command-line toolkit for processing aerial drone imagery into orthophotos, digital elevation models (DEMs), and 3D textured models. ([Website](https://opendronemap.org/))
+* [Potree](https://github.com/potree/potree) [![GitHub stars](https://img.shields.io/github/stars/potree/potree?style=social&color=white)](https://github.com/potree/potree/stargazers) - WebGL-based point cloud renderer capable of streaming and visualizing billions of photogrammetry and LiDAR points in the browser. ([Website](http://potree.org/))
+* [CloudCompare](https://github.com/CloudCompare/CloudCompare) [![GitHub stars](https://img.shields.io/github/stars/CloudCompare/CloudCompare?style=social&color=white)](https://github.com/CloudCompare/CloudCompare/stargazers) - 3D point cloud and triangular mesh processing software designed for comparing dense point clouds from photogrammetry and LiDAR. ([Website](https://cloudcompare.org/))
+* [WebODM](https://github.com/WebODM/WebODM) [![GitHub stars](https://img.shields.io/github/stars/WebODM/WebODM?style=social&color=white)](https://github.com/WebODM/WebODM/stargazers) - User-friendly, extendable web interface and API for OpenDroneMap with map visualization and point cloud measurement tools. ([Website](https://webodm.org/))
+* [PDAL (Point Data Abstraction Library)](https://github.com/PDAL/PDAL) [![GitHub stars](https://img.shields.io/github/stars/PDAL/PDAL?style=social&color=white)](https://github.com/PDAL/PDAL/stargazers) - C++ library and CLI tools for translating and manipulating point cloud data across GIS and photogrammetry formats. ([Website](https://pdal.io/))
+* [Entwine](https://github.com/connormanning/entwine) [![GitHub stars](https://img.shields.io/github/stars/connormanning/entwine?style=social&color=white)](https://github.com/connormanning/entwine/stargazers) - Data organization library for massive point clouds, organizing trillions of points into streamable octree structures for Potree and Cesium. ([Website](https://entwine.io/))
+* [NodeODM](https://github.com/OpenDroneMap/NodeODM) [![GitHub stars](https://img.shields.io/github/stars/OpenDroneMap/NodeODM?style=social&color=white)](https://github.com/OpenDroneMap/NodeODM/stargazers) - Lightweight REST API server wrapping OpenDroneMap for distributed cloud or local photogrammetry processing.
+* [ClusterODM](https://github.com/OpenDroneMap/ClusterODM) [![GitHub stars](https://img.shields.io/github/stars/OpenDroneMap/ClusterODM?style=social&color=white)](https://github.com/OpenDroneMap/ClusterODM/stargazers) - NodeODM-compatible autoscalable load balancer and task tracker for horizontally scaling aerial photogrammetry pipelines.
 
 ### SLAM, RGB-D & Real-Time 3D Scanning
 
-
-
-* [Open3D](http://open3d.org) - Modern open-source library supporting rapid 3D data processing, RGB-D odometry, TSDF volume integration, and surface reconstruction. ([Source Code](https://github.com))
-
-* [RTAB-Map](http://github.io) - Real-Time Appearance-Based Mapping library for RGB-D, stereo, and LiDAR graph-based SLAM 3D reconstruction. ([Source Code](https://github.com))
-
-* [ORB-SLAM3](https://github.com) - Accurate open-source library for visual, visual-inertial, and multi-map SLAM supporting monocular, stereo, and RGB-D cameras.
-
-* [Kintinuous / ElasticFusion](https://github.com) - Real-time dense visual SLAM system capable of building globally consistent surfel-based 3D models without pose graph optimization.
-
-* [DUSt3R](https://naverlabs.com) - Geometric 3D vision foundation model enabling dense, unconstrained 3D reconstruction from uncalibrated image pairs without known camera intrinsics. ([Source Code](https://github.com))
-
-* [MASt3R](https://github.com) - Grounding image matching in 3D for dense multi-view stereo and metric 3D reconstruction from arbitrary photos.
-
-
+* [Open3D](https://github.com/isl-org/Open3D) [![GitHub stars](https://img.shields.io/github/stars/isl-org/Open3D?style=social&color=white)](https://github.com/isl-org/Open3D/stargazers) - Modern open-source library supporting rapid 3D data processing, RGB-D odometry, TSDF volume integration, and surface reconstruction. ([Website](http://www.open3d.org/))
+* [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) [![GitHub stars](https://img.shields.io/github/stars/UZ-SLAMLab/ORB_SLAM3?style=social&color=white)](https://github.com/UZ-SLAMLab/ORB_SLAM3/stargazers) - Accurate open-source library for visual, visual-inertial, and multi-map SLAM supporting monocular, stereo, and RGB-D cameras.
+* [DUSt3R](https://github.com/naver/dust3r) [![GitHub stars](https://img.shields.io/github/stars/naver/dust3r?style=social&color=white)](https://github.com/naver/dust3r/stargazers) - Geometric 3D vision foundation model enabling dense, unconstrained 3D reconstruction from uncalibrated image pairs without known camera intrinsics. ([Project Page](https://dust3r.europe.naverlabs.com/))
+* [FAST-LIO](https://github.com/hku-mars/FAST_LIO) [![GitHub stars](https://img.shields.io/github/stars/hku-mars/FAST_LIO?style=social&color=white)](https://github.com/hku-mars/FAST_LIO/stargazers) - Computationally efficient and robust LiDAR-inertial odometry framework for real-time 3D mapping and scanning.
+* [RTAB-Map](https://github.com/introlab/rtabmap) [![GitHub stars](https://img.shields.io/github/stars/introlab/rtabmap?style=social&color=white)](https://github.com/introlab/rtabmap/stargazers) - Real-Time Appearance-Based Mapping library for RGB-D, stereo, and LiDAR graph-based SLAM 3D reconstruction. ([Website](https://introlab.github.io/rtabmap/))
+* [MASt3R](https://github.com/naver/mast3r) [![GitHub stars](https://img.shields.io/github/stars/naver/mast3r?style=social&color=white)](https://github.com/naver/mast3r/stargazers) - Grounding image matching in 3D for dense multi-view stereo and metric 3D reconstruction from arbitrary photos.
+* [SplaTAM](https://github.com/spla-tam/SplaTAM) [![GitHub stars](https://img.shields.io/github/stars/spla-tam/SplaTAM?style=social&color=white)](https://github.com/spla-tam/SplaTAM/stargazers) - Real-time dense RGB-D SLAM and tracking/mapping pipeline built on 3D Gaussian Splatting. ([Project Page](https://spla-tam.github.io/))
+* [MonoGS (Gaussian Splatting SLAM)](https://github.com/muskie82/MonoGS) [![GitHub stars](https://img.shields.io/github/stars/muskie82/MonoGS?style=social&color=white)](https://github.com/muskie82/MonoGS/stargazers) - Real-time monocular and RGB-D SLAM system using 3D Gaussian Splatting as the sole scene representation. ([Project Page](https://rmurai.co.uk/projects/GaussianSplattingSLAM/))
+* [ElasticFusion](https://github.com/mp3guy/ElasticFusion) [![GitHub stars](https://img.shields.io/github/stars/mp3guy/ElasticFusion?style=social&color=white)](https://github.com/mp3guy/ElasticFusion/stargazers) - Real-time dense visual SLAM system capable of building globally consistent surfel-based 3D models without pose graph optimization.
+* [NICE-SLAM](https://github.com/cvg/nice-slam) [![GitHub stars](https://img.shields.io/github/stars/cvg/nice-slam?style=social&color=white)](https://github.com/cvg/nice-slam/stargazers) - Neural Implicit Scalable Encoding for real-time RGB-D SLAM and dense indoor scene reconstruction. ([Project Page](https://pengsongyou.github.io/nice-slam/))
+* [nvblox](https://github.com/nvidia-isaac/nvblox) [![GitHub stars](https://img.shields.io/github/stars/nvidia-isaac/nvblox?style=social&color=white)](https://github.com/nvidia-isaac/nvblox/stargazers) - GPU-accelerated signed distance field (TSDF/ESDF) 3D reconstruction library for robotics and real-time depth mapping.
+* [Kintinuous](https://github.com/mp3guy/Kintinuous) [![GitHub stars](https://img.shields.io/github/stars/mp3guy/Kintinuous?style=social&color=white)](https://github.com/mp3guy/Kintinuous/stargazers) - Spatially extended KinectFusion-based dense RGB-D SLAM system with loop closure for large-scale 3D scanning.
 
 ### Mesh Processing & Point Cloud Utilities
 
-
-
-* [MeshLab](https://meshlab.net) - Open-source system for processing, cleaning, healing, remeshing, texturing, and converting unstructured 3D triangular meshes. ([Source Code](https://github.com))
-
-* [Blender](https://blender.org) - Free and open-source 3D creation suite widely used for cleaning, retopologizing, baking textures, and rendering photogrammetry scans. ([Source Code](https://blender.org))
-
-* [PCL (Point Cloud Library)](https://pointclouds.org) - Standalone, large-scale, open C++ project for 2D/3D image and point cloud processing. ([Source Code](https://github.com))
-
-* [Instant Meshes](https://github.com) - Interactive field-aligned mesh generator for automatic quad-dominant retopology of dense photogrammetry scans.
+* [Blender](https://github.com/blender/blender) [![GitHub stars](https://img.shields.io/github/stars/blender/blender?style=social&color=white)](https://github.com/blender/blender/stargazers) - Free and open-source 3D creation suite widely used for cleaning, retopologizing, baking textures, and rendering photogrammetry scans. ([Website](https://www.blender.org/))
+* [PCL (Point Cloud Library)](https://github.com/PointCloudLibrary/pcl) [![GitHub stars](https://img.shields.io/github/stars/PointCloudLibrary/pcl?style=social&color=white)](https://github.com/PointCloudLibrary/pcl/stargazers) - Standalone, large-scale, open C++ project for 2D/3D image and point cloud processing. ([Website](https://pointclouds.org/))
+* [PyTorch3D](https://github.com/facebookresearch/pytorch3d) [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/pytorch3d?style=social&color=white)](https://github.com/facebookresearch/pytorch3d/stargazers) - FAIR's library of reusable, differentiable components for 3D computer vision, meshes, point clouds, and neural rendering. ([Website](https://pytorch3d.org/))
+* [Instant Meshes](https://github.com/wjakob/instant-meshes) [![GitHub stars](https://img.shields.io/github/stars/wjakob/instant-meshes?style=social&color=white)](https://github.com/wjakob/instant-meshes/stargazers) - Interactive field-aligned mesh generator for automatic quad-dominant retopology of dense photogrammetry scans.
+* [CGAL](https://github.com/CGAL/cgal) [![GitHub stars](https://img.shields.io/github/stars/CGAL/cgal?style=social&color=white)](https://github.com/CGAL/cgal/stargazers) - Computational Geometry Algorithms Library providing robust surface reconstruction, meshing, and point cloud processing in C++. ([Website](https://www.cgal.org/))
+* [MeshLab](https://github.com/cnr-isti-vclab/meshlab) [![GitHub stars](https://img.shields.io/github/stars/cnr-isti-vclab/meshlab?style=social&color=white)](https://github.com/cnr-isti-vclab/meshlab/stargazers) - Open-source system for processing, cleaning, healing, remeshing, texturing, and converting unstructured 3D triangular meshes. ([Website](https://www.meshlab.net/))
+* [libigl](https://github.com/libigl/libigl) [![GitHub stars](https://img.shields.io/github/stars/libigl/libigl?style=social&color=white)](https://github.com/libigl/libigl/stargazers) - Simple header-only C++ geometry processing library for mesh parameterization, Poisson reconstruction, and surface analysis. ([Website](https://libigl.github.io/))
+* [PyVista](https://github.com/pyvista/pyvista) [![GitHub stars](https://img.shields.io/github/stars/pyvista/pyvista?style=social&color=white)](https://github.com/pyvista/pyvista/stargazers) - Pythonic VTK interface for 3D plotting, mesh inspection, and point cloud visualization. ([Website](https://docs.pyvista.org/))
+* [Trimesh](https://github.com/mikedh/trimesh) [![GitHub stars](https://img.shields.io/github/stars/mikedh/trimesh?style=social&color=white)](https://github.com/mikedh/trimesh/stargazers) - Pure-Python library for loading, repairing, slicing, and analyzing triangular 3D meshes. ([Website](https://trimesh.org/))
+* [PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab) [![GitHub stars](https://img.shields.io/github/stars/cnr-isti-vclab/PyMeshLab?style=social&color=white)](https://github.com/cnr-isti-vclab/PyMeshLab/stargazers) - Official Python bindings for MeshLab's filters to automate photogrammetry mesh cleanup and decimation pipelines.
 
 
 
