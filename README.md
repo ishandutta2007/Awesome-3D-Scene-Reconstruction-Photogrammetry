@@ -1,42 +1,23 @@
-# Awesome-3D-Scene-Reconstruction-Photogrammetry
-
 # Awesome 3D Scene Reconstruction & Photogrammetry [![Awesome](https://awesome.re)](https://awesome.re)
 
+**Curated directory of open-source 3D scene reconstruction software, photogrammetry pipelines, Structure-from-Motion (SfM), Multi-View Stereo (MVS), 3D Gaussian Splatting (3DGS), Neural Radiance Fields (NeRF), Visual SLAM, drone mapping, and commercial 3D scanning platforms.**
 
-
-Top 3D Scene Reconstruction Photogrammetry (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source 3D scene reconstruction software, Structure-from-Motion (SfM) pipelines, Multi-View Stereo (MVS) libraries, Neural Radiance Fields (NeRF), 3D Gaussian Splatting tools, and commercial/SaaS photogrammetry platforms.
-
-
+> Looking for the best open-source photogrammetry software, COLMAP alternatives, 3D Gaussian Splatting frameworks, or LiDAR/RGB-D SLAM libraries? Star this repository to bookmark the most popular, actively maintained tools ranked by GitHub stars and commercial market scale.
 
 ## Contents
 
-
-
 - [Open-Source Software](#open-source-software)
-
   - [Full Photogrammetry Pipelines & GUI Suites](#full-photogrammetry-pipelines--gui-suites)
-
   - [Structure-from-Motion (SfM) & Multi-View Stereo (MVS)](#structure-from-motion-sfm--multi-view-stereo-mvs)
-
   - [3D Gaussian Splatting & Neural Radiance Fields (NeRF)](#3d-gaussian-splatting--neural-radiance-fields-nerf)
-
   - [Aerial Drone Mapping & GIS Photogrammetry](#aerial-drone-mapping--gis-photogrammetry)
-
   - [SLAM, RGB-D & Real-Time 3D Scanning](#slam-rgb-d--real-time-3d-scanning)
-
   - [Mesh Processing & Point Cloud Utilities](#mesh-processing--point-cloud-utilities)
-
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
+  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [Quick Selection Guide](#quick-selection-guide)
 - [Contributing](#contributing)
-
 - [License](#license)
-
-
 
 ---
 
@@ -140,3 +121,26 @@ The global photogrammetry and 3D reconstruction software market is estimated at 
 | [Luma AI](https://lumalabs.ai) | Cloud-powered 3D capture app and web platform turning smartphone videos into photorealistic NeRFs, 3D Gaussian Splats, and game-ready meshes. | Starts at **$30/month** ($25/mo billed annually at $300/yr) for Plus (10,000 credits/mo); Pro $90/mo (40,000 credits/mo); Ultra $300/mo (150,000 credits/mo). | Free 3D Capture app supports free NeRF/Splat capture and web viewing (non-commercial); web workspace provides introductory trial credits (~30 watermarked draft-res generations/mo, non-commercial; no unlimited permanent free tier). | **$4B valuation** ($900M Series C) / **tens of millions USD est. ARR** |
 | [Polycam](https://poly.cam) | Mobile and web 3D scanning platform supporting LiDAR capture, cloud photogrammetry, Gaussian Splatting, and floor plan generation. | Starts at **$30/month** ($150/yr or $12.50/mo billed annually) for Basic; Business starts at **$400/year per user**; Enterprise starts at **$1,200/year per user** (3-seat min). | **Free forever** plan limited to **5 photogrammetry captures** (max **150 photos/capture**), **GLTF-only mesh exports**, and public link sharing (7-day free trial on annual Basic plan). | **~$6M–$6.5M est. annual revenue** ($22.1M total VC funding) |
 | [Agisoft Metashape](https://agisoft.com) | Standalone commercial photogrammetry product performing photogrammetric processing of digital images and generating 3D spatial data. | One-time perpetual license: **$179 USD** (Standard Edition, node-locked) and **$3,499 USD** (Professional Edition); Educational licenses at $59 (Standard) / $549 (Pro). | **30-day free trial** with full Professional Edition access and no project size, export, or watermark restrictions (no permanent free tier after trial). | **~$3M–$5M est. annual revenue** (bootstrapped private company, $0 VC) |
+
+---
+
+## Quick Selection Guide
+
+- **Desktop Photogrammetry & Textured Meshes:** Start with **COLMAP + OpenMVS**, **Meshroom**, or **RealityCapture** (free under $1M revenue).
+- **Real-Time Photorealistic Novel View Synthesis (3DGS / NeRF):** Use **Nerfstudio**, **gsplat**, **Brush** (cross-platform WebGPU), or **LichtFeld Studio**.
+- **Drone Mapping, Orthophotos & GIS:** Choose **OpenDroneMap (ODM) / WebODM** paired with **PDAL**, **Potree**, and **CloudCompare**.
+- **Robotics, Real-Time RGB-D & Visual-Inertial SLAM:** Pick **ORB-SLAM3**, **RTAB-Map**, **FAST-LIO**, or **DUSt3R / VGGT** for uncalibrated multi-view geometry.
+- **Mesh Cleanup, Retopology & Point Cloud Automation:** Combine **Blender**, **MeshLab / PyMeshLab**, **Open3D**, and **Instant Meshes**.
+
+## Contributing
+
+Contributions are welcome! To suggest a new open-source 3D reconstruction tool, photogrammetry library, or SaaS platform:
+
+1. Fork the repository and create a feature branch.
+2. Add the project under the appropriate category in `README.md`, keeping open-source entries sorted descending by GitHub stars and SaaS entries sorted descending by company size.
+3. Include a concise, factual description, working links, and up-to-date star badge or pricing details.
+4. Open a Pull Request describing your additions.
+
+## License
+
+This curated list is licensed under the [MIT License](LICENSE).
